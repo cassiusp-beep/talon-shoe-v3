@@ -33,3 +33,6 @@ This folder is the live repo: https://github.com/cassiusp-beep/talon-shoe-v3 (pu
 - `.gitignore` keeps out the slicer exports (except the current plate job), archive/, sources/ (recording, screenshots), check meshes, the v3i print STLs and older Rhino files.
 - The plate job export/analysis_v3j/plate4_PLA/job.3mf is tracked, so a re-slice shows up as a change.
 - The older copy in the V2 repo (branch shoe-v3, folder shoe-v3/) is a snapshot from 2026-12-06 and won't be updated.
+
+## Chat history
+docs/chat/: the full Shoe V3 conversation with Claude (cleaned), so teammates can see why things are the way they are. Regenerate with `scripts/export_chat.py`.
