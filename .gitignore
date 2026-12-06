@@ -1,0 +1,14 @@
+# heavy or private: kept on the Mac only
+export/
+archive/
+sources/
+scripts/__pycache__/
+*.pyc
+.DS_Store
+# meshes for checks / the v3i fallback's print STLs (rebuildable)
+models/*_check.stl
+models/talon_v3_attach_v3i_L.stl
+models/talon_v3_attach_v3i_R.stl
+# only the current Rhino files
+rhino/*
+!rhino/*v3j*

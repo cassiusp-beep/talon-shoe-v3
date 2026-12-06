@@ -1,0 +1,101 @@
+{
+ "sensor_centre_built": {
+  "x": 171,
+  "y": 75.7
+ },
+ "x_arm": 137.9,
+ "left": "talon_v3_attach_v3i_L.stl",
+ "right": "talon_v3_attach_v3i_R.stl",
+ "frame": "params frame (lateral +y) = LEFT foot; right file = mirror in y",
+ "checks": {
+  "inside_shoe_max_mm": -1.305044086105418,
+  "arm_upper_gap_min": 2.4013880582852516,
+  "cradle_gap_min": 1.305044086105418,
+  "toeoff_oblique_40": [
+   18.602660650030515,
+   12.06220007544217
+  ],
+  "toeoff_oblique_50": [
+   15.892797508286879,
+   10.716057120391572
+  ],
+  "crease_gap_min": 8.326904813612813,
+  "cradle_x": [
+   108.92926788330078,
+   166.58688354492188
+  ],
+  "band_seat_x": {
+   "front": 159.66899087571315,
+   "back": 115.1144099632145
+  },
+  "hook_tip_x": {
+   "front": 166.7057516067136,
+   "back": 109.12293386489057,
+   "front_z": 105.93909191253822,
+   "back_z": 111.99128993573535
+  },
+  "band_front": {
+   "x": 159.66899087571315,
+   "min_gap_to_part_mm": 13.27880269817186,
+   "lateral_y_max": 52.67419924000431
+  },
+  "band_back": {
+   "x": 115.1144099632145,
+   "min_gap_to_part_mm": 15.024297677251177,
+   "lateral_y_max": 43.91492344533413
+  },
+  "cone_blocked": 0,
+  "band_front_vs_cone_mm": 15.164227065817634,
+  "tray_overlap_mm3": 0.0,
+  "board_fit_blocked_pts": 0,
+  "usb_plug_blocked_pts": 0,
+  "openings_blocked": {
+   "bay": false,
+   "lens window": false,
+   "bay corner": false,
+   "USB notch (medial wall, local z 14)": false,
+   "rim wire slot (local z 14)": false,
+   "front hook crook": false,
+   "back hook crook": false
+  },
+  "wire_path_blocked_points": 0,
+  "wire_path_points": 100,
+  "groove_roof_mm": [
+   2.9996544218212198,
+   3.0000016791827666,
+   3.000001722490823
+  ],
+  "chamfer_probe_solid": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "lip_probe_solid": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "sharp_convex_edge_length_mm": 234.1282335374305,
+  "volume_cm3": 30.54850184696865,
+  "gates": {
+   "toe-off 40 deg cradle >= 10.0": true,
+   "toe-off 40 deg arm/pocket >= 8.0": true,
+   "toe-off 50 deg cradle >= 4.0": true,
+   "toe-off 50 deg arm/pocket >= 4.0": true,
+   "crease gap under the cradle >= 6": true,
+   "part outside the shoe": true,
+   "arm >= 2 mm off the upper": true,
+   "front band seat <= F - 8": true,
+   "sensor cone clear": true,
+   "tray fits (0 overlap)": true,
+   "all openings open": true,
+   "wire path open end to end": true,
+   "lips present": true,
+   "channel roof >= 3": true,
+   "sensor board drops into the bay": true,
+   "USB-C plug clears the notch": true
+  }
+ }
+}
