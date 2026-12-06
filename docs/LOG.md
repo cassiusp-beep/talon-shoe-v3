@@ -70,3 +70,4 @@ Newest at the bottom. Decisions are in decisions.md, mistakes in MISTAKES.md.
   - Rhino: rhino/talon_v3_attach_v3j_rightfoot_b.3dm.
 - 2026-12-06: L/R letters engraved (scripts/label_lr.py, 0.6 deep, ~7 mm capitals, outside of the medial cradle wall, bed face). R checked in Rhino: reads correctly. Plate re-sliced.
 - 2026-12-06: Cassius is unloading the TPU from nozzle 1 to print the v3j plate in PLA on nozzle 1 (CLI estimate 6.59 h) instead of nozzle 2 (est. 12.3 h). App time not yet confirmed.
+- 2026-12-06: Shoe V3 is now its own git repo, github.com/cassiusp-beep/talon-shoe-v3 (public). The V2 repo's 61 untracked files were backed up to V2 main.
